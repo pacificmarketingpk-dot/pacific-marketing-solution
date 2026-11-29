@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 
 const TITLE = "Mobile App Development in Houston: iOS & Android";
 const DESCRIPTION = "Need an iOS or Android app? Our Houston team builds native and cross-platform mobile apps for US businesses. Fixed quote, full source code.";
@@ -267,9 +266,9 @@ const BODY = `<main id="main-content" tabindex="-1">
 export default function Page() {
   return (
     <>
-      <Script id="faq-ld" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_LD) }} />
-      <Script id="video-ld" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(VIDEO_LD) }} />
-      <Script id="page-ld" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_LD) }} />
+      <script id="faq-ld" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_LD) }} />
+      <script id="video-ld" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(VIDEO_LD) }} />
+      <script id="page-ld" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_LD) }} />
       <div suppressHydrationWarning dangerouslySetInnerHTML={{ __html: BODY }} />
     </>
   );
