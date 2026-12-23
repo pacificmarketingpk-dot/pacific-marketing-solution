@@ -4,6 +4,7 @@ const TITLE = "Digital Marketing & AI Automation Agency Houston, TX";
 const DESCRIPTION = "Grow your business with a Houston digital marketing and AI automation agency offering SEO, lead generation, paid ads, CRM and custom software solutions.";
 
 export const metadata: Metadata = {
+  verification: { google: "eaOGc2t65AYaoA556-6WN9jZ9YUxEk3yieFQmpgOB2M" },
   title: TITLE,
   description: DESCRIPTION,
   alternates: {
